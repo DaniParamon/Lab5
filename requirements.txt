@@ -1,0 +1,6 @@
+pandas==2.3.3
+numpy
+pyarrow
+dask[dataframe]
+modin[ray]
+notebook
